@@ -7,6 +7,12 @@
     ],
     "tasks": [
         {
+            "title": "Working on my GitHub Profile",
+            "category": "Development",
+            "status": "In Progress",
+            "completed": false
+        },
+        {
             "title": "Working on a Book Store Application",
             "category": "Development",
             "status": "In Progress",
