@@ -26,17 +26,15 @@ and turning ideas into real-world applications.
 
 ### 🎯 Today's Tasks
 
-**Progress: 0/7 tasks (0%)**
+**Progress: 0/5 tasks (0%)**
 
 `░░░░░░░░░░░░░░░░░░░░`
 
-- [ ] **Working on a Book Store Application** · `Development` · ![Not Started](https://img.shields.io/badge/Not%20Started-lightgrey)
-- [ ] **Learning Google's Antigravity** · `Learning` · ![Not Started](https://img.shields.io/badge/Not%20Started-lightgrey)
+- [ ] **Working on a Book Store Application** · `Development` · ![In Progress](https://img.shields.io/badge/In%20Progress-orange)
+- [ ] **Learning Google's Antigravity** · `Learning` · ![In Progress](https://img.shields.io/badge/In%20Progress-orange)
 - [ ] **Solve 2 SQL problem daily** · `Practice` · ![Not Started](https://img.shields.io/badge/Not%20Started-lightgrey)
-- [ ] **Research and Install drifty's workcat** · `Research` · ![Not Started](https://img.shields.io/badge/Not%20Started-lightgrey)
 - [ ] **Why doesn’t IRCTC Crash?** · `Learning` · ![Not Started](https://img.shields.io/badge/Not%20Started-lightgrey)
 - [ ] **Spring AI, Langchain4j, RAG, MCP Server** · `Learning` · ![Not Started](https://img.shields.io/badge/Not%20Started-lightgrey)
-- [ ] **PDF generation with SpringBoot4** · `Development` · ![Not Started](https://img.shields.io/badge/Not%20Started-lightgrey)
 
 ### 🔥 Today's Focus
 
@@ -46,8 +44,7 @@ and turning ideas into real-world applications.
 
 | Date | Completed | Progress |
 |---|---:|---:|
-| 2026-11-26 | 0/7 | 0% |
-| 2026-11-25 | 0/8 | 0% |
+| 2026-11-27 | 0/5 | 0% |
 
 ## 🚀 What I'm Working On
 
@@ -145,6 +142,6 @@ and turning ideas into real-world applications.
 
 **BUILDING · LEARNING · IMPROVING · EVERY SINGLE DAY 🚀**
 
-<sub>Last generated: 29 November 2026, 05:24 AM IST</sub>
+<sub>Last generated: 29 November 2026, 07:46 PM IST</sub>
 
 </div>
