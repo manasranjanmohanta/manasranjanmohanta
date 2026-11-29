@@ -1,5 +1,5 @@
 {
-    "date": "2026-11-26",
+    "date": "2026-11-29",
     "focus": [
         "Backend Engineering",
         "System Design",
@@ -25,12 +25,6 @@
             "completed": false
         },
         {
-            "title": "Research and Install drifty's workcat",
-            "category": "Research",
-            "status": "Completed",
-            "completed": true
-        },
-        {
             "title": "Why doesn’t IRCTC Crash?",
             "category": "Learning",
             "status": "Not Started",
@@ -41,12 +35,6 @@
             "category": "Learning",
             "status": "Not Started",
             "completed": false
-        },
-        {
-            "title": "PDF generation with SpringBoot4",
-            "category": "Development",
-            "status": "Completed",
-            "completed": true
         }
     ]
 }

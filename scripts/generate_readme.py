@@ -70,16 +70,15 @@ def prepare_daily_tasks():
         "tasks": tasks_data.get("tasks", [])
     }
 
-    history = history_data.get("history", [])
+    # Keep only the day that just ended; older daily snapshots are discarded.
+    history = [previous_day]
 
-    # Avoid duplicate history entries
-    if not any(item.get("date") == stored_date for item in history):
-        history.append(previous_day)
-
-    # Reset checklist for the new day
-    for task in tasks_data.get("tasks", []):
-        task["completed"] = False
-        task["status"] = "Not Started"
+    # Completed tasks belong in the archived day, not in the active checklist.
+    # Carry every unfinished task forward with its current status.
+    tasks_data["tasks"] = [
+        task for task in tasks_data.get("tasks", [])
+        if task.get("status") != "Completed" and not task.get("completed", False)
+    ]
 
     tasks_data["date"] = today
 
@@ -89,7 +88,7 @@ def prepare_daily_tasks():
     save_json("task_history.json", history_data)
 
     print(f"Archived tasks for {stored_date}")
-    print(f"Started fresh checklist for {today}")
+    print(f"Carried unfinished tasks forward to {today}")
 
     return tasks_data, history_data
 
