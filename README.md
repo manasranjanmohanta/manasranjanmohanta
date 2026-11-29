@@ -26,10 +26,11 @@ and turning ideas into real-world applications.
 
 ### 🎯 Today's Tasks
 
-**Progress: 0/5 tasks (0%)**
+**Progress: 0/6 tasks (0%)**
 
 `░░░░░░░░░░░░░░░░░░░░`
 
+- [ ] **Working on my GitHub Profile** · `Development` · ![In Progress](https://img.shields.io/badge/In%20Progress-orange)
 - [ ] **Working on a Book Store Application** · `Development` · ![In Progress](https://img.shields.io/badge/In%20Progress-orange)
 - [ ] **Learning Google's Antigravity** · `Learning` · ![In Progress](https://img.shields.io/badge/In%20Progress-orange)
 - [ ] **Solve 2 SQL problem daily** · `Practice` · ![Not Started](https://img.shields.io/badge/Not%20Started-lightgrey)
@@ -142,6 +143,6 @@ and turning ideas into real-world applications.
 
 **BUILDING · LEARNING · IMPROVING · EVERY SINGLE DAY 🚀**
 
-<sub>Last generated: 29 November 2026, 07:46 PM IST</sub>
+<sub>Last generated: 29 November 2026, 07:48 PM IST</sub>
 
 </div>
