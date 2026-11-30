@@ -73,12 +73,23 @@ def prepare_daily_tasks():
     # Keep only the day that just ended; older daily snapshots are discarded.
     history = [previous_day]
 
-    # Completed tasks belong in the archived day, not in the active checklist.
-    # Carry every unfinished task forward with its current status.
-    tasks_data["tasks"] = [
-        task for task in tasks_data.get("tasks", [])
-        if task.get("status") != "Completed" and not task.get("completed", False)
-    ]
+    # Completed tasks belong in the archived day. Practice tasks repeat daily,
+    # so keep them in the active checklist and reset their progress.
+    active_tasks = []
+    for task in tasks_data.get("tasks", []):
+        is_completed = (
+            task.get("status") == "Completed"
+            or task.get("completed", False)
+        )
+
+        if task.get("category", "").strip().casefold() == "practice":
+            task["status"] = "Not Started"
+            task["completed"] = False
+            active_tasks.append(task)
+        elif not is_completed:
+            active_tasks.append(task)
+
+    tasks_data["tasks"] = active_tasks
 
     tasks_data["date"] = today
 
