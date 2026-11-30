@@ -1,13 +1,19 @@
 {
     "history": [
         {
-            "date": "2026-11-27",
+            "date": "2026-11-29",
             "focus": [
                 "Backend Engineering",
                 "System Design",
                 "Continuous Learning"
             ],
             "tasks": [
+                {
+                    "title": "Working on my GitHub Profile",
+                    "category": "Development",
+                    "status": "In Progress",
+                    "completed": false
+                },
                 {
                     "title": "Working on a Book Store Application",
                     "category": "Development",
