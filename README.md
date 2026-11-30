@@ -22,18 +22,17 @@ and turning ideas into real-world applications.
 
 ## 📅 Today's Dashboard
 
-**Sunday, 29 November 2026**
+**Monday, 30 November 2026**
 
 ### 🎯 Today's Tasks
 
-**Progress: 1/6 tasks (17%)**
+**Progress: 0/5 tasks (0%)**
 
-`███░░░░░░░░░░░░░░░░░`
+`░░░░░░░░░░░░░░░░░░░░`
 
 - [ ] **Working on my GitHub Profile** · `Development` · ![In Progress](https://img.shields.io/badge/In%20Progress-orange)
 - [ ] **Working on a Book Store Application** · `Development` · ![In Progress](https://img.shields.io/badge/In%20Progress-orange)
 - [ ] **Learning Google's Antigravity** · `Learning` · ![In Progress](https://img.shields.io/badge/In%20Progress-orange)
-- [x] **Solve 2 SQL problem daily** · `Practice` · ![Completed](https://img.shields.io/badge/Completed-brightgreen)
 - [ ] **Why doesn’t IRCTC Crash?** · `Learning` · ![Not Started](https://img.shields.io/badge/Not%20Started-lightgrey)
 - [ ] **Spring AI, Langchain4j, RAG, MCP Server** · `Learning` · ![Not Started](https://img.shields.io/badge/Not%20Started-lightgrey)
 
@@ -45,7 +44,7 @@ and turning ideas into real-world applications.
 
 | Date | Completed | Progress |
 |---|---:|---:|
-| 2026-11-27 | 0/5 | 0% |
+| 2026-11-29 | 1/6 | 17% |
 
 ## 🚀 What I'm Working On
 
@@ -143,6 +142,6 @@ and turning ideas into real-world applications.
 
 **BUILDING · LEARNING · IMPROVING · EVERY SINGLE DAY 🚀**
 
-<sub>Last generated: 29 November 2026, 08:29 PM IST</sub>
+<sub>Last generated: 30 November 2026, 06:10 AM IST</sub>
 
 </div>
