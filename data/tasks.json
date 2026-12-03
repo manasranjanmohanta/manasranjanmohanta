@@ -1,5 +1,5 @@
 {
-    "date": "2026-12-02",
+    "date": "2026-12-04",
     "focus": [
         "Backend Engineering",
         "System Design",
@@ -28,7 +28,7 @@
             "title": "Solve 2 SQL problem daily",
             "category": "Practice",
             "status": "Not Started",
-            "completed": true
+            "completed": false
         },
         {
             "title": "Why doesn’t IRCTC Crash?",
