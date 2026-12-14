@@ -22,7 +22,7 @@ and turning ideas into real-world applications.
 
 ## 📅 Today's Dashboard
 
-**Sunday, 13 December 2026**
+**Monday, 14 December 2026**
 
 ### 🎯 Today's Tasks
 
@@ -31,10 +31,10 @@ and turning ideas into real-world applications.
 `░░░░░░░░░░░░░░░░░░░░`
 
 - [ ] **Working on a Book Store Application** · `Development` · ![In Progress](https://img.shields.io/badge/In%20Progress-orange)
-- [ ] **Learning Google's Antigravity** · `Learning` · ![In Progress](https://img.shields.io/badge/In%20Progress-orange)
 - [ ] **Solve 2 SQL problem daily** · `Practice` · ![Not Started](https://img.shields.io/badge/Not%20Started-lightgrey)
+- [ ] **Solve Stream problem daily** · `Practice` · ![Not Started](https://img.shields.io/badge/Not%20Started-lightgrey)
+- [ ] **DSA** · `Practice` · ![Not Started](https://img.shields.io/badge/Not%20Started-lightgrey)
 - [ ] **Why doesn’t IRCTC Crash?** · `Learning` · ![Not Started](https://img.shields.io/badge/Not%20Started-lightgrey)
-- [ ] **Spring AI, Langchain4j, RAG, MCP Server** · `Learning` · ![Not Started](https://img.shields.io/badge/Not%20Started-lightgrey)
 
 ### 🔥 Today's Focus
 
@@ -44,7 +44,7 @@ and turning ideas into real-world applications.
 
 | Date | Completed | Progress |
 |---|---:|---:|
-| 2026-12-12 | 0/5 | 0% |
+| 2026-12-13 | 0/5 | 0% |
 
 ## 🚀 What I'm Working On
 
@@ -142,6 +142,6 @@ and turning ideas into real-world applications.
 
 **BUILDING · LEARNING · IMPROVING · EVERY SINGLE DAY 🚀**
 
-<sub>Last generated: 13 December 2026, 01:11 PM IST</sub>
+<sub>Last generated: 14 December 2026, 10:33 AM IST</sub>
 
 </div>

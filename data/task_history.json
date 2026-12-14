@@ -1,7 +1,7 @@
 {
     "history": [
         {
-            "date": "2026-12-12",
+            "date": "2026-12-13",
             "focus": [
                 "Backend Engineering",
                 "System Design",
@@ -15,25 +15,25 @@
                     "completed": false
                 },
                 {
-                    "title": "Learning Google's Antigravity",
-                    "category": "Learning",
-                    "status": "In Progress",
-                    "completed": false
-                },
-                {
                     "title": "Solve 2 SQL problem daily",
                     "category": "Practice",
                     "status": "Not Started",
                     "completed": false
                 },
                 {
-                    "title": "Why doesn’t IRCTC Crash?",
-                    "category": "Learning",
+                    "title": "Solve Stream problem daily",
+                    "category": "Practice",
                     "status": "Not Started",
                     "completed": false
                 },
                 {
-                    "title": "Spring AI, Langchain4j, RAG, MCP Server",
+                    "title": "DSA",
+                    "category": "Practice",
+                    "status": "Not Started",
+                    "completed": false
+                },
+                {
+                    "title": "Why doesn’t IRCTC Crash?",
                     "category": "Learning",
                     "status": "Not Started",
                     "completed": false
